@@ -1,4 +1,3 @@
-## Tutorial
 
 To install the EFI you will need the zip for your macOS System version.
 _note that you can use the Catalina EFI for older versions of macOS but you will need to change the AirportItlwm for your macOS version, the Released EFI are Plug and Play and you will not need to change anything if you are using 10.15+_
