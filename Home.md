@@ -1,1 +1,1 @@
-Welcome to the ChuwiCorebookPro wiki!
+Go To Tutorial if you need help using the EFI
